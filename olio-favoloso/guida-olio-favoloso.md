@@ -91,8 +91,6 @@ Ricordatelo così: **l'Olio Favoloso si dosa a gocce, non a cucchiai.**
 
 ## I mille usi dell'Olio Favoloso (quelli che funzionano davvero)
 
-Abbiamo preso la lista storica dei "mille usi" scritta da Maria Francesca Cavaleri, l'abbiamo rimessa in ordine e l'abbiamo divisa per momento della giornata. Così trovi subito quello che ti serve.
-
 ### 🛁 La sera: per staccare
 
 **Bagno rilassante.** Sciogli 15-20 gocce in un cucchiaio di sale grosso o in un po' di bagnoschiuma, poi versa tutto nella vasca. (L'olio da solo galleggia e finisce sulla pelle puro: il sale o il sapone servono a disperderlo.)
@@ -142,6 +140,16 @@ Dentro ci sono **tre mente diverse (menta piperita, menta arvense e menta verde)
 **Massaggio sul petto la sera.** 3-4 gocce in un cucchiaio di olio vegetale, massaggiato su petto e schiena prima di dormire.
 
 > 🧠 **Perché sembra di respirare meglio?** Mentolo ed eucaliptolo attivano dei recettori della pelle e delle mucose chiamati TRPM8: sono gli stessi che reagiscono al freddo. Il cervello interpreta quel segnale come "aria fresca che entra". È una sensazione vera, piacevole e immediata. Ma è una sensazione, non una cura: se il raffreddore non passa, o se hai febbre o difficoltà a respirare, chiama il medico.
+
+### ☀️ D'estate: le zanzare
+
+Pino, eucalipto, menta, citronella, lavanda, geranio, chiodi di garofano: le zanzare **non amano** questi profumi. E nell'Olio Favoloso ci sono tutti.
+
+**Nel diffusore.** Dal tardo pomeriggio, quando le zanzare iniziano a girare, 5-8 gocce nell'acqua del diffusore, in terrazzo o nella stanza dove stai. Oppure su un batuffolo di cotone vicino alla finestra.
+
+**Prima di uscire.** 3-4 gocce in una noce di crema corpo o di olio vegetale, spalmate su caviglie, polsi, collo e dietro le orecchie. Per la sera all'aperto, rinnova dopo un paio d'ore. *(Solo la sera: con il sole addosso, gli agrumi della formula possono macchiare la pelle.)*
+
+**Dopo la puntura.** Una goccia sul ponfo, picchiettata con la punta del dito. Il fresco del mentolo dà subito sollievo dal prurito e ti toglie la voglia di grattarti.
 
 ### 💆 Per la pelle e i capelli
 

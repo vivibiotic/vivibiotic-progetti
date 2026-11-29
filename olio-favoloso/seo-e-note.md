@@ -25,7 +25,8 @@
 
 L'articolo "I mille usi dell'olio favoloso" contiene indicazioni che ho tolto o riscritto, perché per un **cosmetico** sono rischiose (Reg. UE 1223/2009 e 655/2013 sui claim) o pericolose per chi le legge:
 
-- **Claim terapeutici tolti:** "effetto anestetizzante", "antidolorifico", "previene la caduta dei capelli", "trattamento dell'acne", "micosi delle unghie", "anticellulite", "anti-rughe", "slogature", "ematomi", "contro zanzare e cimici" (quest'ultimo lo farebbe rientrare tra i biocidi).
+- **Claim terapeutici tolti:** "effetto anestetizzante", "antidolorifico", "previene la caduta dei capelli", "trattamento dell'acne", "micosi delle unghie", "anticellulite", "anti-rughe", "slogature", "ematomi".
+- **Zanzare:** reinserite su richiesta (diffusore, sulla pelle prima di uscire, dopo la puntura), scritte come "le zanzare non amano questi profumi" e senza promettere protezione. Attenzione: un prodotto che si dichiara "repellente per insetti" rientra tra i biocidi (Reg. UE 528/2012) e richiede un'autorizzazione specifica; la formulazione più prudente evita la parola "repellente".
 - **Uso puro:** ammesso in poche gocce su zone limitate (pianta del piede, nuca, muscoli). Su viso e zone ampie diluito. Allineare la scheda prodotto, che oggi dice "meglio diluiti".
 - **Goccia sulla lampadina:** rischio incendio, tolto.
 - **20 gocce sul piatto doccia:** rischio scivolamento, spostato su un panno appeso.
