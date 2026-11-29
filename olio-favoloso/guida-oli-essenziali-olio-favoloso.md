@@ -431,22 +431,93 @@ Una resina persiana dal profumo verdissimo, come di foglie spezzate. Usata nell'
 
 ---
 
-## La base vegetale: il veicolo che nutre
+## Gli oli vegetali: la base che nutre
 
-Gli oli essenziali sono potenti. Per questo, nell'Olio Favoloso viaggiano su una base di **oli vegetali** che li porta sulla pelle, la nutre e la protegge.
+Gli oli essenziali sono potenti e volatili. Da soli evaporerebbero in pochi minuti e, puri, sarebbero troppo aggressivi. Per questo, nell'Olio Favoloso viaggiano su una base di **oli vegetali**: il veicolo che li porta sulla pelle, ne rallenta l'evaporazione e intanto nutre.
 
-| Olio | Cosa porta alla pelle |
-|---|---|
-| **Mais** (*Zea mays*) | Leggero, ricco di acido linoleico |
-| **Girasole** (*Helianthus annuus*) | Vitamina E, acidi grassi essenziali |
-| **Vinacciolo** (*Vitis vinifera*) | Leggerissimo, non unge, ricco di polifenoli |
-| **Avocado** (*Persea gratissima*) | Nutriente, ricco di vitamine A, D, E |
-| **Germe di grano** (*Triticum vulgare*) | Il più ricco di vitamina E naturale |
-| **Mandorle dolci** (*Prunus amygdalus dulcis*) | Il classico olio emolliente, delicato |
-| **Arachidi** (*Arachis hypogaea*) | Emolliente, ammorbidente |
-| **Noce** (estratto, *Juglans regia*) | Nutriente |
+Un olio vegetale non è un olio essenziale. Non profuma e non è volatile: è il **grasso** del seme o del frutto, fatto di acidi grassi, vitamine e fitosteroli. È quello che la pelle riconosce come "simile a sé".
 
-È grazie a questa base che l'Olio Favoloso si assorbe in fretta e **non unge**.
+### Prima, una cosa sugli acidi grassi
+
+Due acidi grassi ricorrono in tutti questi oli, e conviene conoscerli:
+
+- **Acido linoleico (omega-6).** La pelle lo usa per costruire le **ceramidi**, il "cemento" che tiene insieme le cellule dello strato più superficiale. Quando manca, la pelle diventa secca, ruvida e perde acqua. Gli oli ricchi di linoleico sono leggeri, si assorbono in fretta e non ungono.
+- **Acido oleico (omega-9).** È più ricco e avvolgente: ammorbidisce, nutre, dà elasticità. Gli oli ricchi di oleico sono più "corposi".
+
+Il segreto di una buona base è l'equilibrio tra i due. Ed è quello che trovi nell'Olio Favoloso.
+
+> 🔬 **Non tutti gli oli naturali fanno bene alla pelle.** Uno studio dell'Università di Sheffield ha confrontato olio d'oliva e olio di girasole sulla pelle di volontari per quattro settimane. L'olio d'oliva, ricchissimo di oleico, ha **indebolito** la barriera cutanea e causato un leggero rossore. L'olio di girasole, ricco di linoleico, l'ha **preservata** e ha migliorato l'idratazione (Danby, 2013). È per questo che una buona base non si sceglie a caso.
+
+### Girasole
+*Helianthus annuus*
+
+Il sole in un seme. È uno degli oli più ricchi di **acido linoleico** e di **vitamina E**. Come hai appena letto, è anche uno dei pochi oli studiati per il suo effetto sulla barriera della pelle: la protegge e migliora l'idratazione (Danby, 2013). Leggero, si assorbe in fretta.
+
+**Per la pelle:** barriera, idratazione, pelle secca o sensibile.
+
+### Mais
+*Zea mays*
+
+L'olio dei chicchi di mais è leggero e fluido, ricco di **acido linoleico** e di **fitosteroli**, molecole vegetali simili al colesterolo della nostra pelle. Contiene anche vitamina E. È un ottimo veicolo: distribuisce bene gli oli essenziali e non lascia residui.
+
+**Per la pelle:** ammorbidente, leggero, adatto a tutti i tipi di pelle.
+
+### Vinacciolo
+*Vitis vinifera*
+
+Dai semi dell'uva, uno scarto della vendemmia che diventa prezioso. È l'olio "secco" per eccellenza: fino al 70% di **acido linoleico**, leggerissimo, praticamente non unge. Contiene **proantocianidine** (OPC) e polifenoli, potenti antiossidanti, e vitamina E.
+
+**Per la pelle:** pelli miste e grasse, massaggi su zone ampie, sensazione asciutta.
+
+### Avocado
+*Persea gratissima*
+
+Dalla polpa del frutto. È l'opposto del vinacciolo: ricco, denso, nutriente. Prevalentemente **acido oleico**, con **fitosteroli**, **lecitina** e vitamine **A, D ed E**. Penetra bene ed è tra gli oli più usati per la pelle secca e matura.
+
+**Per la pelle:** nutrimento profondo, elasticità, pelle secca, talloni e gomiti.
+
+### Germe di grano
+*Triticum vulgare*
+
+È l'olio vegetale **più ricco di vitamina E naturale** in assoluto. La vitamina E è un antiossidante: protegge le cellule della pelle dall'ossidazione e, cosa meno nota, **protegge anche gli altri oli della miscela**, che così si conservano più a lungo. È un conservante naturale dentro la formula.
+
+**Per la pelle:** antiossidante, nutriente, pelle stanca o segnata dal sole.
+
+### Mandorle dolci
+*Prunus amygdalus dulcis*
+
+Il grande classico, l'olio che le nostre nonne usavano su tutto, anche sui neonati. Equilibrato: circa due terzi di **acido oleico** e un quarto di **acido linoleico**, più vitamina E. Delicatissimo, emolliente, lenisce la sensazione di pelle che tira e prude.
+
+**Per la pelle:** emolliente, lenitivo, pelle delicata, massaggi.
+
+### Arachidi
+*Arachis hypogaea*
+
+Morbido e ammorbidente, ricco di **acido oleico** e **linoleico** in buon equilibrio, con vitamina E. Scivola bene sulla pelle: per questo è usato da sempre negli oli da massaggio.
+
+**Per la pelle:** emolliente, scorrevolezza nel massaggio.
+
+### Noce (estratto)
+*Juglans regia*
+
+Dai gherigli della noce. Porta nella formula un tocco di **omega-3** (acido alfa-linolenico), più raro negli oli vegetali, e sostanze antiossidanti.
+
+**Per la pelle:** nutriente, antiossidante.
+
+### In sintesi
+
+| Olio | Acido grasso principale | Sensazione | Il suo dono |
+|---|---|---|---|
+| **Girasole** | Linoleico | Leggero | Protegge la barriera, idrata |
+| **Mais** | Linoleico | Leggero | Ottimo veicolo, fitosteroli |
+| **Vinacciolo** | Linoleico | Secco, non unge | Antiossidanti (OPC) |
+| **Avocado** | Oleico | Ricco | Vitamine A, D, E, nutrimento |
+| **Germe di grano** | Linoleico | Medio | Il più ricco di vitamina E |
+| **Mandorle dolci** | Oleico | Medio | Emolliente, lenitivo |
+| **Arachidi** | Oleico | Scorrevole | Massaggio |
+| **Noce** | Linoleico e omega-3 | Medio | Omega-3 |
+
+Oli leggeri e oli ricchi, in equilibrio: è grazie a questa base che l'Olio Favoloso si assorbe in fretta e **non unge**.
 
 ⚠️ Arachidi, mandorle e noce: se sei allergica o allergico alla frutta a guscio, non usarlo.
 
@@ -493,24 +564,25 @@ Qui capisci *perché* l'Olio Favoloso ha queste avvertenze:
 2. **Benke D. et al.** (2009). GABA A receptors as in vivo substrate for the anxiolytic action of valerenic acid, a major constituent of valerian root extracts. *Neuropharmacology*. [doi:10.1016/j.neuropharm.2008.06.013](https://doi.org/10.1016/j.neuropharm.2008.06.013)
 3. **Busse D. et al.** (2014). A synthetic sandalwood odorant induces wound-healing processes in human keratinocytes via the olfactory receptor OR2AT4. *Journal of Investigative Dermatology*. [doi:10.1038/jid.2014.273](https://doi.org/10.1038/jid.2014.273)
 4. **Carson C.F., Hammer K.A., Riley T.V.** (2006). Melaleuca alternifolia (Tea Tree) oil: a review of antimicrobial and other medicinal properties. *Clinical Microbiology Reviews*. [doi:10.1128/CMR.19.1.50-62.2006](https://doi.org/10.1128/CMR.19.1.50-62.2006)
-5. **Galeotti N. et al.** (2002). Menthol: a natural analgesic compound. *Neuroscience Letters*. [doi:10.1016/s0304-3940(01)02527-7](https://doi.org/10.1016/s0304-3940(01)02527-7)
-6. **Gertsch J. et al.** (2008). Beta-caryophyllene is a dietary cannabinoid. *PNAS*. [doi:10.1073/pnas.0803601105](https://doi.org/10.1073/pnas.0803601105)
-7. **Göbel H. et al.** (1996). Effectiveness of Oleum menthae piperitae and paracetamol in therapy of headache of the tension type. *Der Nervenarzt*. [doi:10.1007/s001150050040](https://doi.org/10.1007/s001150050040)
-8. **Göbel H. et al.** (2016). Peppermint oil in the acute treatment of tension-type headache. *Der Schmerz*. [doi:10.1007/s00482-016-0109-6](https://doi.org/10.1007/s00482-016-0109-6)
-9. **Han S.H. et al.** (2006). Effect of aromatherapy on symptoms of dysmenorrhea in college students: a randomized placebo-controlled clinical trial. *Journal of Alternative and Complementary Medicine*. [doi:10.1089/acm.2006.12.535](https://doi.org/10.1089/acm.2006.12.535)
-10. **Harada H. et al.** (2018). Linalool odor-induced anxiolytic effects in mice. *Frontiers in Behavioral Neuroscience*. [doi:10.3389/fnbeh.2018.00241](https://doi.org/10.3389/fnbeh.2018.00241)
-11. **Hongratanaworakit T., Buchbauer G.** (2004). Evaluation of the harmonizing effect of ylang-ylang oil on humans after inhalation. *Planta Medica*. [doi:10.1055/s-2004-827186](https://doi.org/10.1055/s-2004-827186)
-12. **Hunt R. et al.** (2013). Aromatherapy as treatment for postoperative nausea: a randomized trial. *Anesthesia & Analgesia*. [doi:10.1213/ANE.0b013e31824a0b1c](https://doi.org/10.1213/ANE.0b013e31824a0b1c)
-13. **Lehrner J. et al.** (2005). Ambient odors of orange and lavender reduce anxiety and improve mood in a dental office. *Physiology & Behavior*. [doi:10.1016/j.physbeh.2005.06.031](https://doi.org/10.1016/j.physbeh.2005.06.031)
-14. **Li Q. et al.** (2009). Effect of phytoncide from trees on human natural killer cell function. *International Journal of Immunopathology and Pharmacology*. [doi:10.1177/039463200902200410](https://doi.org/10.1177/039463200902200410)
-15. **Maia M.F., Moore S.J.** (2011). Plant-based insect repellents: a review of their efficacy, development and testing. *Malaria Journal*. [doi:10.1186/1475-2875-10-S1-S11](https://doi.org/10.1186/1475-2875-10-S1-S11)
-16. **McKemy D.D., Neuhausser W.M., Julius D.** (2002). Identification of a cold receptor reveals a general role for TRP channels in thermosensation. *Nature*. [doi:10.1038/nature719](https://doi.org/10.1038/nature719)
-17. **Moss M., Oliver L.** (2012). Plasma 1,8-cineole correlates with cognitive performance following exposure to rosemary essential oil aroma. *Therapeutic Advances in Psychopharmacology*. [doi:10.1177/2045125312436573](https://doi.org/10.1177/2045125312436573)
-18. **Ou M.C. et al.** (2012). Pain relief assessment by aromatic essential oil massage on outpatients with primary dysmenorrhea: a randomized, double-blind clinical trial. *Journal of Obstetrics and Gynaecology Research*. [doi:10.1111/j.1447-0756.2011.01802.x](https://doi.org/10.1111/j.1447-0756.2011.01802.x)
-19. **Takaishi M. et al.** (2012). 1,8-cineole, a TRPM8 agonist, is a novel natural antagonist of human TRPA1. *Molecular Pain*. [doi:10.1186/1744-8069-8-86](https://doi.org/10.1186/1744-8069-8-86)
-20. **Widrig R. et al.** (2007). Choosing between NSAID and arnica for topical treatment of hand osteoarthritis in a randomised, double-blind study. *Rheumatology International*. [doi:10.1007/s00296-007-0304-y](https://doi.org/10.1007/s00296-007-0304-y)
-21. **Xu H., Blair N.T., Clapham D.E.** (2005). Camphor activates and strongly desensitizes the transient receptor potential vanilloid subtype 1 channel in a vanilloid-independent mechanism. *Journal of Neuroscience*. [doi:10.1523/JNEUROSCI.2574-05.2005](https://doi.org/10.1523/JNEUROSCI.2574-05.2005)
-22. **Xu H. et al.** (2006). Oregano, thyme and clove-derived flavors and skin sensitizers activate specific TRP channels. *Nature Neuroscience*. [doi:10.1038/nn1692](https://doi.org/10.1038/nn1692)
+5. **Danby S.G. et al.** (2013). Effect of olive and sunflower seed oil on the adult skin barrier: implications for neonatal skin care. *Pediatric Dermatology*. [doi:10.1111/j.1525-1470.2012.01865.x](https://doi.org/10.1111/j.1525-1470.2012.01865.x)
+6. **Galeotti N. et al.** (2002). Menthol: a natural analgesic compound. *Neuroscience Letters*. [doi:10.1016/s0304-3940(01)02527-7](https://doi.org/10.1016/s0304-3940(01)02527-7)
+7. **Gertsch J. et al.** (2008). Beta-caryophyllene is a dietary cannabinoid. *PNAS*. [doi:10.1073/pnas.0803601105](https://doi.org/10.1073/pnas.0803601105)
+8. **Göbel H. et al.** (1996). Effectiveness of Oleum menthae piperitae and paracetamol in therapy of headache of the tension type. *Der Nervenarzt*. [doi:10.1007/s001150050040](https://doi.org/10.1007/s001150050040)
+9. **Göbel H. et al.** (2016). Peppermint oil in the acute treatment of tension-type headache. *Der Schmerz*. [doi:10.1007/s00482-016-0109-6](https://doi.org/10.1007/s00482-016-0109-6)
+10. **Han S.H. et al.** (2006). Effect of aromatherapy on symptoms of dysmenorrhea in college students: a randomized placebo-controlled clinical trial. *Journal of Alternative and Complementary Medicine*. [doi:10.1089/acm.2006.12.535](https://doi.org/10.1089/acm.2006.12.535)
+11. **Harada H. et al.** (2018). Linalool odor-induced anxiolytic effects in mice. *Frontiers in Behavioral Neuroscience*. [doi:10.3389/fnbeh.2018.00241](https://doi.org/10.3389/fnbeh.2018.00241)
+12. **Hongratanaworakit T., Buchbauer G.** (2004). Evaluation of the harmonizing effect of ylang-ylang oil on humans after inhalation. *Planta Medica*. [doi:10.1055/s-2004-827186](https://doi.org/10.1055/s-2004-827186)
+13. **Hunt R. et al.** (2013). Aromatherapy as treatment for postoperative nausea: a randomized trial. *Anesthesia & Analgesia*. [doi:10.1213/ANE.0b013e31824a0b1c](https://doi.org/10.1213/ANE.0b013e31824a0b1c)
+14. **Lehrner J. et al.** (2005). Ambient odors of orange and lavender reduce anxiety and improve mood in a dental office. *Physiology & Behavior*. [doi:10.1016/j.physbeh.2005.06.031](https://doi.org/10.1016/j.physbeh.2005.06.031)
+15. **Li Q. et al.** (2009). Effect of phytoncide from trees on human natural killer cell function. *International Journal of Immunopathology and Pharmacology*. [doi:10.1177/039463200902200410](https://doi.org/10.1177/039463200902200410)
+16. **Maia M.F., Moore S.J.** (2011). Plant-based insect repellents: a review of their efficacy, development and testing. *Malaria Journal*. [doi:10.1186/1475-2875-10-S1-S11](https://doi.org/10.1186/1475-2875-10-S1-S11)
+17. **McKemy D.D., Neuhausser W.M., Julius D.** (2002). Identification of a cold receptor reveals a general role for TRP channels in thermosensation. *Nature*. [doi:10.1038/nature719](https://doi.org/10.1038/nature719)
+18. **Moss M., Oliver L.** (2012). Plasma 1,8-cineole correlates with cognitive performance following exposure to rosemary essential oil aroma. *Therapeutic Advances in Psychopharmacology*. [doi:10.1177/2045125312436573](https://doi.org/10.1177/2045125312436573)
+19. **Ou M.C. et al.** (2012). Pain relief assessment by aromatic essential oil massage on outpatients with primary dysmenorrhea: a randomized, double-blind clinical trial. *Journal of Obstetrics and Gynaecology Research*. [doi:10.1111/j.1447-0756.2011.01802.x](https://doi.org/10.1111/j.1447-0756.2011.01802.x)
+20. **Takaishi M. et al.** (2012). 1,8-cineole, a TRPM8 agonist, is a novel natural antagonist of human TRPA1. *Molecular Pain*. [doi:10.1186/1744-8069-8-86](https://doi.org/10.1186/1744-8069-8-86)
+21. **Widrig R. et al.** (2007). Choosing between NSAID and arnica for topical treatment of hand osteoarthritis in a randomised, double-blind study. *Rheumatology International*. [doi:10.1007/s00296-007-0304-y](https://doi.org/10.1007/s00296-007-0304-y)
+22. **Xu H., Blair N.T., Clapham D.E.** (2005). Camphor activates and strongly desensitizes the transient receptor potential vanilloid subtype 1 channel in a vanilloid-independent mechanism. *Journal of Neuroscience*. [doi:10.1523/JNEUROSCI.2574-05.2005](https://doi.org/10.1523/JNEUROSCI.2574-05.2005)
+23. **Xu H. et al.** (2006). Oregano, thyme and clove-derived flavors and skin sensitizers activate specific TRP channels. *Nature Neuroscience*. [doi:10.1038/nn1692](https://doi.org/10.1038/nn1692)
 
 ---
 
