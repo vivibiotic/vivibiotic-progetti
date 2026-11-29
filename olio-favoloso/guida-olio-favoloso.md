@@ -60,17 +60,17 @@ Ti diamo tre motivi.
 
 ---
 
-## Come si usano gli oli essenziali: le tre vie
+## Come si usano gli oli essenziali: le quattro vie
 
-Gli oli essenziali entrano in contatto con il corpo in tre modi. L'Olio Favoloso funziona in tutti e tre.
+Gli oli essenziali entrano in contatto con il corpo in quattro modi. L'Olio Favoloso funziona in tutti.
 
-| | **1. Sotto il piede** | **2. Annusato** | **3. Massaggio** |
-|---|---|---|---|
-| **Come** | 2-3 gocce sulla pianta del piede, massaggia fino ad assorbimento | 1-2 gocce tra i palmi o su un fazzoletto, poi respiri lenti | Puro in poche gocce sulla zona, oppure 5 gocce in una noce di crema o in un cucchiaio di olio vegetale |
-| **Perché funziona** | La pelle della pianta è spessa e tollera bene le essenze; i pori sono tanti e il gesto è rapido | L'olfatto arriva diretto ai centri delle emozioni: l'effetto si sente in pochi secondi | Il calore delle mani e il movimento aiutano l'olio a distribuirsi e sciolgono le tensioni |
-| **Quando** | La sera prima di dormire, o al mattino per svegliarti | Nei momenti di stress, prima di una riunione, quando sei raffreddato | Prima e dopo lo sport, a fine giornata su nuca, spalle e gambe |
+| | **1. Pianta del piede** | **2. Inalazione** | **3. Ombelico** | **4. Massaggio** |
+|---|---|---|---|---|
+| **Come** | 2-3 gocce pure sotto ogni piede, massaggia fino ad assorbimento | 1-2 gocce tra i palmi o su un fazzoletto, poi respiri lenti | 2-3 gocce, pure o in olio vegetale, massaggio circolare intorno all'ombelico in senso orario | Puro in poche gocce sulla zona, oppure 5 gocce in una noce di crema |
+| **Perché funziona** | La pelle della pianta è spessa e tollera bene le essenze | L'olfatto arriva diretto ai centri delle emozioni: l'effetto si sente in pochi secondi | Tradizione antica; la pelle della pancia è sottile e il massaggio addominale scioglie le tensioni | Il calore delle mani e il movimento distribuiscono l'olio e rilassano i muscoli |
+| **Quando** | La sera prima di dormire, o al mattino per svegliarti | Stress, prima di una riunione, raffreddore | Pancia tesa, giorni del ciclo, agitazione | Prima e dopo lo sport, a fine giornata su nuca, spalle e gambe |
 
-E poi c'è una quarta via, meno conosciuta: **la casa**. Nell'acqua dei pavimenti, nel sapone, nel bucato. Ne parliamo più avanti.
+E poi c'è un'altra via, meno conosciuta: **la casa**. Nell'acqua dei pavimenti, nel sapone, nel bucato. Ne parliamo più avanti.
 
 ### Puro o diluito?
 
@@ -290,6 +290,8 @@ Oppure puoi tenere un flacone sul comodino e uno in bagno.
 **Un bosco intero in 100 ml. Poche gocce per il corpo, la testa e la casa.**
 
 👉 **[Scopri l'Olio Favoloso](https://vivibiotic.it/products/olio-favoloso-100ml)**
+
+*Vuoi sapere cosa fa ognuna delle 96 piante? Leggi la guida **Dentro l'Olio Favoloso, olio per olio**.*
 
 *P.S. Se sei sensibile ai profumi, inizia da una goccia sola sul fazzoletto. Se ti piace, il resto della guida è qui che ti aspetta.*
 
