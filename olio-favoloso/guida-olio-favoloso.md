@@ -163,7 +163,7 @@ Pino, eucalipto, menta, citronella, lavanda, geranio, chiodi di garofano: le zan
 
 **Dopo la rasatura.** Una goccia in un po' di crema o di balsamo dopobarba neutro.
 
-**Nei giorni del ciclo.** Un massaggio lento e circolare sulla pancia con 2-3 gocce diluite in olio vegetale, magari con una borsa dell'acqua calda. Coccola, non terapia.
+**Nei giorni del ciclo.** Quando la pancia è tesa e il basso ventre tira, 3-4 gocce, pure o in un cucchiaino di olio vegetale. Massaggia con movimenti circolari lenti **intorno all'ombelico, in senso orario**, allargando piano piano il cerchio fino al basso ventre. Due o tre minuti, respirando con calma. Poi una borsa dell'acqua calda e una coperta. Il calore delle mani, il fresco balsamico e il profumo che arriva dritto ai centri delle emozioni lavorano insieme: è il momento in cui l'Olio Favoloso diventa una coccola vera.
 
 ### 🏠 In casa
 
